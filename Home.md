@@ -11,7 +11,7 @@
     * [Day 1](#day-1)
     * [Day 2](#day-2)
     * [Day 3](#day-3)
-    * [Day 3](#day-3)
+    * [Day 4](#day-4)
 
 ---
 
@@ -72,7 +72,7 @@ _finish prototype & core gameplay_
 #### Day 4
 _creating prototype for core gameplay_
 * polish gameplay
-** 
+** Add Social Features
 
 
 [Back to top ^](#)
