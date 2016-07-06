@@ -60,14 +60,19 @@ _planing your game_
 * Creating GDD & Goals/Milestones
 
 #### Day 2
-_finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+_creating prototype for core gameplay_
+* develop the grid
+* create objects/spritenodes
+* create algorithm
 
 #### Day 3
-* [goals for the week]
+_finish prototype & core gameplay_
+* 
 
 #### Day 4
-* [goals for the week]
+_creating prototype for core gameplay_
+* polish gameplay
+** 
 
 
 [Back to top ^](#)
