@@ -8,25 +8,23 @@
     * [Controls/Input](#controlsinput)
     * [Classes](#classessks)
   * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-1)
-    * [Week 2](#week-2)
-    * [Week 3](#week-3)
-    * [Week 4](#week-4)
-    * [Week 5](#week-5)
-    * [Week 6](#week-6)
+    * [Day 1](#day-1)
+    * [Day 2](#day-2)
+    * [Day 3](#day-3)
+    * [Day 3](#day-3)
 
 ---
 
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The objective of Whack-a-dot is to tap on the correct corresponding colored shape to a colored shape that is given, when it spawns randomly on the screen.  When the player correctly matches the colored shape they earn points. When they incorrectly match the colored shapes they immediately lose the game and their score is tabulated. 
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+Players are given a randomly generated colored shape that will spawn randomly on the screen according to spawn timer (determined by difficulty).  They must only tap shapes that exist on the screen with the corresponding color given.  If no colored shapes exist on the screen for the given color, the player must wait until the given color changes. Given colors change according to an independent timer that displayed to the player with a countdown.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+Levels correspond to increased difficulty of the spawn timers of the colored shapes.
 
 [Back to top ^](#)
 
@@ -35,16 +33,20 @@
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Menu Screen (Start Button | Level/Difficulty Settings | High Scores) 
+* Level/Difficulty Selection Screen
+* Game Play Scene
+* Game Over Screen (Score Summary | Restart Button)
+* High Scores Screen (?Facebook integration)
 
 #### Controls/Input
-[describe the control scheme used in the game]
+Tapping on shapes
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * No classes because this game is so easy we don't need it
 * SKS
-  * [list SKS files you will need to create]
+  * Different Color Dots
 
 [Back to top ^](#)
 
@@ -53,26 +55,19 @@
 ### MVP Milestones
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
-#### Week 1
+#### Day 1
 _planing your game_
-* [goals for the week]
+* Creating GDD & Goals/Milestones
 
-#### Week 2
+#### Day 2
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
 
-#### Week 3
+#### Day 3
 * [goals for the week]
 
-#### Week 4
-* [goals for the week, should be finishing all core gameplay]
-
-#### Week 5
-_starting the polish_
+#### Day 4
 * [goals for the week]
 
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 [Back to top ^](#)
