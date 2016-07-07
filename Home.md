@@ -44,7 +44,8 @@ Tapping on shapes
 
 #### Classes/SKS
 * Classes
-  * No classes because this game is so easy we don't need it
+  * Grid
+  * Dots
 * SKS
   * Different Color Dots
 
@@ -62,12 +63,16 @@ _planing your game_
 #### Day 2
 _creating prototype for core gameplay_
 * develop the grid
+* test the grid with all sprites
 * create objects/spritenodes
-* create algorithm
 
 #### Day 3
 _finish prototype & core gameplay_
-* 
+* Add Game Management States
+* Restart Button
+* Scoring Component/Hi-score
+* Timer
+* Difficulty Levels
 
 #### Day 4
 _creating prototype for core gameplay_
